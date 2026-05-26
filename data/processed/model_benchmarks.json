@@ -1,0 +1,181 @@
+{
+  "price": {
+    "models": [
+      {
+        "name": "Na\u00efve Baseline",
+        "type": "baseline",
+        "mape": 21.77,
+        "rmse": 817.14,
+        "mae": 654.34,
+        "description": "Predicts tomorrow = today"
+      },
+      {
+        "name": "Moving Average (4w)",
+        "type": "baseline",
+        "mape": 12.86,
+        "rmse": 657.23,
+        "mae": 455.5,
+        "description": "4-week rolling average"
+      },
+      {
+        "name": "Linear Trend",
+        "type": "statistical",
+        "mape": 18.45,
+        "rmse": 835.61,
+        "mae": 593.53,
+        "description": "OLS linear regression on time"
+      },
+      {
+        "name": "Seasonal Na\u00efve",
+        "type": "statistical",
+        "mape": 13.28,
+        "rmse": 648.48,
+        "mae": 453.77,
+        "description": "Same week, prior year"
+      },
+      {
+        "name": "Our Model (Seasonal Decomp + Ridge)",
+        "type": "our_model",
+        "mape": 10.38,
+        "rmse": 477.26,
+        "mae": 347.27,
+        "description": "Seasonal decomposition + trend extrapolation"
+      }
+    ],
+    "test_period": "Last 52 weeks of 2024-2025",
+    "n_test": 52,
+    "actual_sample": [
+      4690.9742857142855,
+      4603.705714285714,
+      4074.7842857142855,
+      4895.875714285714,
+      3991.338571428572,
+      3906.1428571428573,
+      3409.1,
+      3519.988571428571,
+      3334.8585714285714,
+      4771.884285714286,
+      4293.6957142857145,
+      4503.334285714286
+    ],
+    "our_pred_sample": [
+      4525.079414063526,
+      4667.831407472594,
+      4651.658332921134,
+      4151.802372283677,
+      3872.8789268619566,
+      4017.1586622386385,
+      3950.604811726525,
+      4317.632236647403,
+      4759.709405758285,
+      4519.208610627354,
+      5244.057335546379,
+      5160.747825321875
+    ],
+    "naive_sample": [
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34,
+      3518.34
+    ],
+    "linear_sample": [
+      3142.920510666965,
+      3146.5695709386127,
+      3150.2186312102604,
+      3153.8676914819075,
+      3157.5167517535547,
+      3161.1658120252023,
+      3164.81487229685,
+      3168.463932568497,
+      3172.112992840144,
+      3175.762053111792,
+      3179.4111133834394,
+      3183.0601736550866
+    ]
+  },
+  "yield": {
+    "models": [
+      {
+        "name": "Mean Baseline",
+        "type": "baseline",
+        "r2": 0.0,
+        "mae": 8534.0,
+        "rmse": 9962.0,
+        "description": "Always predict historical mean"
+      },
+      {
+        "name": "Prior Year Na\u00efve",
+        "type": "baseline",
+        "r2": -1.175,
+        "mae": 12439.0,
+        "rmse": 14693.0,
+        "description": "Use last year's yield"
+      },
+      {
+        "name": "OLS Linear Regression",
+        "type": "statistical",
+        "r2": -0.319,
+        "mae": 9826.0,
+        "rmse": 11441.0,
+        "description": "Ordinary least squares on weather features"
+      },
+      {
+        "name": "Our Model (Ridge \u03b1=1.0)",
+        "type": "our_model",
+        "r2": -0.221,
+        "mae": 9324.0,
+        "rmse": 11006.0,
+        "description": "Ridge regression with L2 regularization \u2014 balanced bias/variance"
+      }
+    ],
+    "n_samples": 11,
+    "cv_method": "Leave-One-Out (LOO)",
+    "actual": [
+      179109.0,
+      193478.0,
+      181495.0,
+      195147.0,
+      169438.0,
+      184492.0,
+      175212.0,
+      188964.0,
+      188018.0,
+      163038.0,
+      170144.0
+    ],
+    "our_pred": [
+      180384.1805679732,
+      182019.32534939112,
+      193574.78161715894,
+      184397.8227402375,
+      178667.45061571454,
+      186396.95595656105,
+      172516.5135466735,
+      167260.35752074112,
+      181644.49432650037,
+      178366.09374176213,
+      179905.4775927991
+    ],
+    "years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  }
+}

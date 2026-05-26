@@ -1,0 +1,17 @@
+year,district,crop,area_hectares,total_yield_tonnes,yield_per_hectare,monsoon_rainfall_mm,avg_heat_stress_c,is_forecast
+2015,Nagpur,Orange,57270.0,179109.0,3.13,1010.4,41.4,False
+2016,Nagpur,Orange,59566.0,193478.0,3.25,1083.9,42.8,False
+2017,Nagpur,Orange,57849.0,181495.0,3.14,1200.9,42.7,False
+2018,Nagpur,Orange,62559.0,195147.0,3.12,1163.5,44.1,False
+2019,Nagpur,Orange,59834.0,169438.0,2.83,947.2,42.7,False
+2020,Nagpur,Orange,59816.0,184492.0,3.08,1131.1,44.0,False
+2021,Nagpur,Orange,61806.0,175212.0,2.83,852.7,42.9,False
+2022,Nagpur,Orange,62628.0,188964.0,3.02,879.2,41.5,False
+2023,Nagpur,Orange,62653.0,188018.0,3.0,1074.3,44.3,False
+2024,Nagpur,Orange,63012.0,163038.0,2.59,904.5,42.6,False
+2025,Nagpur,Orange,57281.0,170144.0,2.97,976.9,42.9,False
+2026,Nagpur,Orange,63147.0,166825.0,2.64,938.6,42.9,True
+2027,Nagpur,Orange,63114.0,166645.0,2.64,892.5,41.8,True
+2028,Nagpur,Orange,64517.0,153686.0,2.38,1031.0,41.8,True
+2029,Nagpur,Orange,64971.0,146234.0,2.25,1037.1,42.1,True
+2030,Nagpur,Orange,64984.0,146859.0,2.26,962.0,42.0,True
